@@ -1,34 +1,13 @@
 Welcome to the reactdemo wiki!
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/7.1.2/mermaid.min.js"></script>
-<script>
-mermaid.initialize({startOnLoad:true});
-</script>
 
-```mermaid
-  graph LR
-      A --- B
-      B-->C[fa:fa-ban forbidden]
-      B-->D(fa:fa-spinner);
-      
-```
-Alternately you can use HTML syntax:
-
-html
-
-<div class="mermaid">
-graph LR
-  A --- B
-  B-->C[fa:fa-ban forbidden]
-  B-->D(fa:fa-spinner);
-</div>
 
 # Architecture
 
 
-```
-Web Client ===> ReactDemo (Javascript app)  ===>  REST Service
-```
+
+🌐 Web Client  ↔️  ![](https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg) ReactDemo (Javascript app)  ↔️   REST Service
+
 
 # How to use the application.
 
