@@ -15,6 +15,7 @@ mermaid.initialize({startOnLoad:true});
 Alternately you can use HTML syntax:
 
 html
+
 <div class="mermaid">
 graph LR
   A --- B
