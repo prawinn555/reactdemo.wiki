@@ -2,22 +2,51 @@ Welcome to the reactdemo wiki!
 
 # Architecture
 
-```flowchart
-st=>start: Start:>http://www.google.com[blank]
-e=>end:>http://www.google.com
-op1=>operation: My Operation
-sub1=>subroutine: My Subroutine
-cond=>condition: Yes
-or No?:>http://www.google.com
-io=>inputoutput: catch something...
-para=>parallel: parallel tasks
 
-st->op1->cond
-cond(yes)->io->e
-cond(no)->para
-para(path1, bottom)->sub1(right)->op1
-para(path2, top)->op1
 ```
+Web Client ===> ReactDemo (Javascript app)  ===>  REST Service
+```
+
+# How to use the application.
+
+# Managing Forms
+
+A form is like a Class. It defines attributes of an Object. For example, we can create a form 'Movie', with attributes 'title', 'genre', 'main actors'.
+
+![image](https://user-images.githubusercontent.com/50048285/81422123-d67bba00-9152-11ea-8358-1a6df3f09d9a.png)
+
+
+In this page, we can list all the forms.
+
+https://prawinn555.github.io/reactdemo/?menu=./demo/ManageForms/ManageForms
+
+![image](https://user-images.githubusercontent.com/50048285/81422645-88b38180-9153-11ea-9989-da849f95d36a.png)
+
+* ✚ (New form) : create a new form
+* ⚙ : Edit the form (ex. add / remove attributes)
+* ✎ : Edit the form in JSON format. We can apply advance features, such as define complexe structures, define REGEX on the attribute values. 
+* 🔍 : View the form data (in JSON)
+* 🗑 : Delete the form.
+* ✚ (in the table rows) : Instanciate an object from the form.
+
+# Managing data (form instances)
+
+In this page http://localhost:3000/?menu=./demo/ManageData/ManageData
+we can list and manage form instances.
+
+![image](https://user-images.githubusercontent.com/50048285/81423500-cebd1500-9154-11ea-9c89-b267c33b0a45.png)
+
+* **Filter by an object type** : Filter by type (ex. only show instances of Movie).
+* 📝 : Edit a form with the RJSF framework (https://github.com/rjsf-team/react-jsonschema-form), the form is generated automatically from the FORM definition.
+* ✎ : Edit the object in JSON format. 
+* 🔍 : View the object (in JSON)
+* 🗑 : Delete the object.
+* ✚ (New instance) : create a new instance
+
+# Example of date structure with interitance
+
+
+http://localhost:3000/?menu=./demo/DynamicForm/JsonFormExample
 
 
 
