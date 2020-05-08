@@ -7,6 +7,6 @@ Visit Live demo
 * On stackblitz : https://stackblitz.com/edit/dynamic-form5
 * On codesandbox : https://codesandbox.io/s/github/prawinn555/reactdemo/tree/codeSandBox
 
-# Understand le code 🤓
+# Understand the code 🤓
 
 See [[Code explanation]] 🤓
