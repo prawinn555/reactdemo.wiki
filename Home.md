@@ -6,7 +6,8 @@ Welcome to the reactdemo wiki!
 
 
 
-🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="20" height="20" /> ReactDemo (Javascript app)  ↔️   REST Service
+🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40" height="40" /> ReactDemo (Javascript app)  ↔️  
+<img src="http://icon-library.com/icon/rest-api-icon-23.html" width="40" height="40" /> REST Service
 
 
 # How to use the application.
