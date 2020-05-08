@@ -5,10 +5,14 @@ Welcome to the reactdemo wiki!
 # Architecture
 
 
+***
+
 <div style="width:500px" >
 🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40" height="40" /> ReactDemo (Javascript app)  ↔️  
 <img src="http://icon-library.com/images/rest-api-icon/rest-api-icon-23.jpg" width="40" height="40" /> REST Service
 </div>
+
+***
 
 # How to use the application.
 
@@ -34,7 +38,7 @@ https://prawinn555.github.io/reactdemo/?menu=./demo/ManageForms/ManageForms
 
 # Managing data (form instances)
 
-In this page http://localhost:3000/?menu=./demo/ManageData/ManageData
+In this page https://prawinn555.github.io/reactdemo/?menu=./demo/ManageData/ManageData
 we can list and manage form instances.
 
 ![image](https://user-images.githubusercontent.com/50048285/81423500-cebd1500-9154-11ea-9c89-b267c33b0a45.png)
@@ -49,7 +53,7 @@ we can list and manage form instances.
 # Example of date structure with interitance
 
 
-http://localhost:3000/?menu=./demo/DynamicForm/JsonFormExample
+https://prawinn555.github.io/reactdemo/?menu=./demo/DynamicForm/JsonFormExample
 
 
 
