@@ -3,6 +3,9 @@
 This demo aim to provide a cool example how to use ReactJS + NodeJS + MongoDB.
 We can also learn how to query data with Mango DB (with JSON Syntax).
 
+## 🎮 Try it 🎳 
+
+https://prawinn555.github.io/reactdemo/?menu=Movies/Movies
 
 
 ## Architecture
