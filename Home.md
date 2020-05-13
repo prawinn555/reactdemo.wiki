@@ -1,25 +1,24 @@
 Welcome to the reactdemo wiki!
 
+# See also 👀
 
-
-# Architecture
-
-
-***
-
-<div style="width:500px" >
-🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40" height="40" /> ReactDemo (Javascript app)  ↔️  
-<img src="http://icon-library.com/images/rest-api-icon/rest-api-icon-23.jpg" width="40" height="40" /> REST Service
-</div>
-
-***
-
-The REST service is https://github.com/prawinn555/nodejs-sql
+* README https://github.com/prawinn555/reactdemo
 
 
 # How to use the application.
 
 # Part 1 : dymanic forms
+
+## Architecture
+
+***
+<div style="width:500px" >
+🌐 Web Client  ↔️  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" width="40" height="40" /> ReactDemo (Javascript app)  ↔️  
+<img src="http://icon-library.com/images/rest-api-icon/rest-api-icon-23.jpg" width="40" height="40" /> REST Service
+</div>
+***
+
+The REST service is https://github.com/prawinn555/nodejs-sql
 
 ## Managing Forms
 
