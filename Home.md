@@ -101,7 +101,7 @@ classDiagram
 
 ## Part 2 : How to use MangoDB.
 
-<img src="https://webassets.mongodb.com/_com_assets/cms/MongoDB_Logo_FullColorBlack_RGB-4td3yuxzjs.png" width="100" alt="LogoMongoDB" />
+<img src="https://webassets.mongodb.com/_com_assets/cms/MongoDB_Logo_FullColorBlack_RGB-4td3yuxzjs.png" width="150" alt="LogoMongoDB" />
 
 * See [[Movies Demo with MongoDB]] 📽️
 * See https://github.com/prawinn555/MongoDBMoviesDemo  for the service code. 
