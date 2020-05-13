@@ -99,7 +99,7 @@ classDiagram
 -->
 
 
-## Part 2 : How to use MangoDB.
+## Part 2 : How to use MangoDB : 🎞️ Movies 📽️ Examples 🎬 🎥
 
 <img src="https://webassets.mongodb.com/_com_assets/cms/MongoDB_Logo_FullColorBlack_RGB-4td3yuxzjs.png" width="150" alt="LogoMongoDB" />
 
