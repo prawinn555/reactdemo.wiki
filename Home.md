@@ -19,7 +19,9 @@ The REST service is https://github.com/prawinn555/nodejs-sql
 
 # How to use the application.
 
-# Managing Forms
+# Part 1 : dymanic forms
+
+## Managing Forms
 
 A form is like a Class. It defines attributes of an Object. For example, we can create a form 'Movie', with attributes 'title', 'genre', 'main actors'.
 
@@ -39,7 +41,7 @@ https://prawinn555.github.io/reactdemo/?menu=./demo/ManageForms/ManageForms
 * 🗑 : Delete the form.
 * ✚ (in the table rows) : Instanciate an object from the form.
 
-# Managing data (form instances)
+## Managing data (form instances)
 
 In this page https://prawinn555.github.io/reactdemo/?menu=./demo/ManageData/ManageData
 we can list and manage form instances.
@@ -53,7 +55,7 @@ we can list and manage form instances.
 * 🗑 : Delete the object.
 * ✚ (New instance) : create a new instance
 
-# Example of date structure with interitance
+## Example of data structure with inheritance
 
 
 https://prawinn555.github.io/reactdemo/?menu=./demo/DynamicForm/JsonFormExample
@@ -95,6 +97,14 @@ classDiagram
 					
 
 -->
+
+
+## Part 2 : How to use MangoDB.
+
+<img src="https://webassets.mongodb.com/_com_assets/cms/MongoDB_Logo_FullColorBlack_RGB-4td3yuxzjs.png" style="width: 200px;">
+
+See [[Movies Demo with MongoDB]] 📽️
+See https://github.com/prawinn555/MongoDBMoviesDemo  for the service code. 
 
 # Online live demo 🐇
 
